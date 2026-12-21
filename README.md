@@ -137,8 +137,7 @@ Follow-up analysis	Count of Yes and No responses
 Booking analysis	Average and median booking lead time
 
 ## Dashboard and Visualisation
-
-
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20dashboard.png)
 
 ## Recommendations
 Based on the findings, the following recommendations are proposed:
