@@ -104,6 +104,7 @@ Neurology recorded the highest appointment volume and revenue, while General had
 - Orthopaedics		259	$68,388.64
 - Cardiology		232	$57,644.78
 - General		227	$62,360.18
+- 
 ![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20Appt.png)
 
 
@@ -112,6 +113,7 @@ Neurology recorded the highest appointment volume and revenue, while General had
 -	February 2026 recorded 89 appointments.
 -	November 2025 recorded 88 appointments.
 -	The lowest recorded monthly volume was November 2026, with one appointment.
+
 ![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/ClinicMonthly.png)
 
 ### Patient demographics
@@ -119,13 +121,16 @@ Neurology recorded the highest appointment volume and revenue, while General had
 -	Female patients accounted for 471 records.
 -	Male patients accounted for 464 records.
 -	No gender was not recorded for 49 appointments.
+
 ![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20Gender.png)
 
 ### Patient follow-up
-•	506 appointments required follow-up.
-•	478 appointments did not require follow-up.
-•	Approximately 51.42% of appointments required follow-up.
+-	506 appointments required follow-up.
+-	478 appointments did not require follow-up.
+-	Approximately 51.42% of appointments required follow-up.
 This indicates that follow-up management is an important aspect of the clinic's patient-care operations.
+
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20follow%20up.png)
 
 ### Booking lead time
 The average booking lead time was approximately 285 days, while the median was 269.5 days. This suggests that the dataset contains relatively long booking intervals. Further investigation is needed to understand whether these represent genuine waiting times or advance bookings.
@@ -143,6 +148,7 @@ Follow-up analysis	Count of Yes and No responses
 Booking analysis	Average and median booking lead time
 
 ## Dashboard and Visualisation
+
 ![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20dashboard.png)
 
 ## Recommendations
