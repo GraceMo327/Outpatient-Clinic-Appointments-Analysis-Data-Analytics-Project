@@ -115,10 +115,11 @@ Neurology recorded the highest appointment volume and revenue, while General had
 ![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/ClinicMonthly.png)
 
 ### Patient demographics
-•	Average patient age was approximately 54 years.
-•	Female patients accounted for 471 records.
-•	Male patients accounted for 464 records.
-•	No gender was not recorded for 49 appointments.
+-	Average patient age was approximately 54 years.
+-	Female patients accounted for 471 records.
+-	Male patients accounted for 464 records.
+-	No gender was not recorded for 49 appointments.
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20Gender.png)
 
 ### Patient follow-up
 •	506 appointments required follow-up.
