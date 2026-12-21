@@ -99,11 +99,13 @@ The analysis produced the following findings from the uploaded dataset.
 
 ### Performance per department
 Neurology recorded the highest appointment volume and revenue, while General had the highest average billing per appointment.
-Department		Appointments	Revenue
-Neurology		266	$69,576.86
-Orthopaedics		259	$68,388.64
-Cardiology		232	$57,644.78
-General		227	$62,360.18
+- Department		Appointments	Revenue
+- Neurology		266	$69,576.86
+- Orthopaedics		259	$68,388.64
+- Cardiology		232	$57,644.78
+- General		227	$62,360.18
+![](
+
 
 ### Monthly appointment trends
 •	October 2025 recorded the highest appointment volume, with 100 appointments.
