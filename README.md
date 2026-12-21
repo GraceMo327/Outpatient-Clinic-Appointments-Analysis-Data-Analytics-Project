@@ -108,10 +108,11 @@ Neurology recorded the highest appointment volume and revenue, while General had
 
 
 ### Monthly appointment trends
-•	October 2025 recorded the highest appointment volume, with 100 appointments.
-•	February 2026 recorded 89 appointments.
-•	November 2025 recorded 88 appointments.
-•	The lowest recorded monthly volume was November 2026, with one appointment.
+-	October 2025 recorded the highest appointment volume, with 100 appointments.
+-	February 2026 recorded 89 appointments.
+-	November 2025 recorded 88 appointments.
+-	The lowest recorded monthly volume was November 2026, with one appointment.
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/ClinicMonthly.png)
 
 ### Patient demographics
 •	Average patient age was approximately 54 years.
