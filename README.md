@@ -104,7 +104,7 @@ Neurology recorded the highest appointment volume and revenue, while General had
 - Orthopaedics		259	$68,388.64
 - Cardiology		232	$57,644.78
 - General		227	$62,360.18
-![](
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20Appt.png)
 
 
 ### Monthly appointment trends
