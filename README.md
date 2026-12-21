@@ -88,12 +88,14 @@ Retained useful date-related fields:
 The analysis produced the following findings from the uploaded dataset.
 
 ### Key performance indicators (KPIs)
-Total appointments -984
-Total recorded revenue - $257,970.46
-Average billing per appointment - $276.20
-Follow-up rate - 51.42%
-Average patient age - 53.72
-Median booking lead time (days) - 269.5
+- Total appointments -984
+- Total recorded revenue - $257,970.46
+- Average billing per appointment - $276.20
+- Follow-up rate - 51.42%
+- Average patient age - 53.72
+- Median booking lead time (days) - 269.5
+
+![](https://github.com/GraceMo327/Outpatient-Clinic-Appointments-Analysis-Data-Analytics-Project/blob/main/Clinic%20KPIs.png)
 
 ### Performance per department
 Neurology recorded the highest appointment volume and revenue, while General had the highest average billing per appointment.
